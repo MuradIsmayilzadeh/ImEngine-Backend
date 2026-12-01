@@ -1,0 +1,8 @@
+{
+  "slug": "playtime-tracker",
+  "name": "Playtime Tracker",
+  "version": "1.0.0",
+  "description": "Tracks how long you have worked on the project this session and in total.",
+  "api": 1,
+  "entry": "main.lua"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "scene-snapshots",
+  "name": "Scene Snapshots",
+  "version": "1.1.0",
+  "description": "Save and restore named snapshots of the scene so you can experiment and roll back safely.",
+  "api": 1,
+  "entry": "main.lua"
+}

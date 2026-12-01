@@ -1,0 +1,8 @@
+{
+  "slug": "undo-redo",
+  "name": "Undo/Redo History",
+  "version": "1.0.0",
+  "description": "Undo and redo scene edits with Ctrl+Z / Ctrl+Y and a history window.",
+  "api": 1,
+  "entry": "main.lua"
+}

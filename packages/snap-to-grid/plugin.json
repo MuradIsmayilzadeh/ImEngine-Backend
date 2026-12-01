@@ -1,0 +1,8 @@
+{
+  "slug": "snap-to-grid",
+  "name": "Snap to Grid",
+  "version": "1.0.0",
+  "description": "Snaps entities to a configurable grid after you move them.",
+  "api": 1,
+  "entry": "main.lua"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "console-log-viewer",
+  "name": "Console Log Viewer",
+  "version": "1.3.0",
+  "description": "A filterable, searchable in-editor log window with severity levels.",
+  "api": 1,
+  "entry": "main.lua"
+}

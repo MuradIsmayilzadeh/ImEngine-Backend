@@ -1,0 +1,8 @@
+{
+  "slug": "screenshot-capture",
+  "name": "Screenshot Capture",
+  "version": "1.0.0",
+  "description": "Press F12 to save a timestamped screenshot of the game view to screenshots/.",
+  "api": 1,
+  "entry": "main.lua"
+}

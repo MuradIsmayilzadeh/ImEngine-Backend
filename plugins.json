@@ -6,16 +6,86 @@
     "version": "1.0.0"
   },
   {
-    "id":2,
-
+    "id": 2,
     "name": "Profiler Tool",
     "description": "Measures frame performance and render timings.",
-    "version": "2.3.1"
+    "version": "2.3.1",
+    "slug": "profiler"
   },
   {
-    "id":3,
+    "id": 3,
     "name": "Material Editor",
     "description": "A tool for creating and editing materials visually.",
     "version": "1.2.0"
+  },
+  {
+    "id": 4,
+    "name": "Console Log Viewer",
+    "description": "A filterable, searchable in-editor log window with severity levels.",
+    "version": "1.3.0",
+    "slug": "console-log-viewer"
+  },
+  {
+    "id": 5,
+    "name": "Scene Snapshots",
+    "description": "Save and restore named snapshots of the scene so you can experiment and roll back safely.",
+    "version": "1.1.0",
+    "slug": "scene-snapshots"
+  },
+  {
+    "id": 6,
+    "name": "Debug Draw",
+    "description": "Overlays bounding boxes, centre marks and names for every entity. F1 toggles it.",
+    "version": "1.0.2",
+    "slug": "debug-draw"
+  },
+  {
+    "id": 7,
+    "name": "Undo/Redo History",
+    "description": "Undo and redo scene edits with Ctrl+Z / Ctrl+Y and a history window.",
+    "version": "1.0.0",
+    "slug": "undo-redo"
+  },
+  {
+    "id": 8,
+    "name": "Autosave",
+    "description": "Periodically saves the scene to autosave/ when it has changed, keeping the newest 5 files.",
+    "version": "1.0.0",
+    "slug": "autosave"
+  },
+  {
+    "id": 9,
+    "name": "Playtime Tracker",
+    "description": "Tracks how long you have worked on the project this session and in total.",
+    "version": "1.0.0",
+    "slug": "playtime-tracker"
+  },
+  {
+    "id": 10,
+    "name": "Entity Search",
+    "description": "Find entities by name and select them with one click.",
+    "version": "1.0.0",
+    "slug": "entity-search"
+  },
+  {
+    "id": 11,
+    "name": "Snap to Grid",
+    "description": "Snaps entities to a configurable grid after you move them.",
+    "version": "1.0.0",
+    "slug": "snap-to-grid"
+  },
+  {
+    "id": 12,
+    "name": "Screenshot Capture",
+    "description": "Press F12 to save a timestamped screenshot of the game view to screenshots/.",
+    "version": "1.0.0",
+    "slug": "screenshot-capture"
+  },
+  {
+    "id": 13,
+    "name": "Notes Pad",
+    "description": "A persistent scratch pad window for to-dos and ideas.",
+    "version": "1.0.0",
+    "slug": "notes-pad"
   }
 ]

@@ -1,0 +1,8 @@
+{
+  "slug": "autosave",
+  "name": "Autosave",
+  "version": "1.0.0",
+  "description": "Periodically saves the scene to autosave/ when it has changed, keeping the newest 5 files.",
+  "api": 1,
+  "entry": "main.lua"
+}

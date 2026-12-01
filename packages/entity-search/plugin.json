@@ -1,0 +1,8 @@
+{
+  "slug": "entity-search",
+  "name": "Entity Search",
+  "version": "1.0.0",
+  "description": "Find entities by name and select them with one click.",
+  "api": 1,
+  "entry": "main.lua"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "debug-draw",
+  "name": "Debug Draw",
+  "version": "1.0.2",
+  "description": "Overlays bounding boxes, centre marks and names for every entity. F1 toggles it.",
+  "api": 1,
+  "entry": "main.lua"
+}

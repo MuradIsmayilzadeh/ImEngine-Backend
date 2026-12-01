@@ -1,0 +1,8 @@
+{
+  "slug": "profiler",
+  "name": "Profiler Tool",
+  "version": "2.3.1",
+  "description": "Measures frame performance and render timings.",
+  "api": 1,
+  "entry": "main.lua"
+}
